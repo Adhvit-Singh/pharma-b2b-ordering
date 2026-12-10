@@ -82,6 +82,11 @@ export default function LoginPage() {
             </CardDescription>
           </CardHeader>
           <CardContent className="px-8 pb-8">
+            {process.env.NEXT_PUBLIC_DEMO_LOGIN_HINT && (
+              <div className="mb-5 p-3 rounded-xl bg-brand-50 border border-brand-100 text-brand-800 text-sm">
+                {process.env.NEXT_PUBLIC_DEMO_LOGIN_HINT}
+              </div>
+            )}
             <form onSubmit={handleLogin} className="space-y-5">
               {error && (
                 <div className="p-3 rounded-xl bg-red-50 border border-red-100 text-red-600 text-sm font-semibold flex items-center gap-2">
