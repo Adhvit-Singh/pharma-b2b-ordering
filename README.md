@@ -91,4 +91,6 @@ Next.js 16, React 19, TypeScript, Tailwind CSS 4, SQLite (better-sqlite3), jose 
 
 **Adhvit Singh**, [GitHub](https://github.com/Adhvit-Singh)
 
-All rights reserved (shared for portfolio review).
+## License
+
+© Adhvit Singh. All rights reserved. The code is public for portfolio review only; please don't copy or reuse it without asking.

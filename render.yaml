@@ -1,0 +1,22 @@
+# Render blueprint for the public demo (free plan).
+# The free plan has no persistent disk, so the demo database is rebuilt from
+# scripts/seed-demo.ts every time the service starts. Changes made by visitors
+# disappear on the next restart, which is what we want for a demo.
+services:
+  - type: web
+    name: pharma-b2b-demo
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci && npm run build
+    startCommand: npm run seed:demo && npm start
+    healthCheckPath: /login
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATABASE_PATH
+        value: /tmp/pharma-demo/demo.sqlite
+      - key: JWT_SECRET
+        generateValue: true
+      - key: NEXT_PUBLIC_DEMO_LOGIN_HINT
+        value: "Demo login: phone 9000000000, password demo1234. All data is fictional and resets on restart."
