@@ -6,6 +6,10 @@ A B2B ordering system for a pharmaceutical wholesaler and the retail pharmacies 
 
 ![CI](https://github.com/Adhvit-Singh/pharma-b2b-ordering/actions/workflows/ci.yml/badge.svg)
 
+**Live demo (admin dashboard):** https://pharma-b2b-demo.onrender.com  
+Log in with phone `9000000000` and password `demo1234`. The data is fictional and resets whenever the server restarts.  
+<sub>Free hosting: the server sleeps when idle, so the first load can take about a minute.</sub>
+
 | Product catalog | Live orders |
 |---|---|
 | ![Product catalog](docs/images/dashboard-products.jpg) | ![Live orders](docs/images/dashboard-orders.jpg) |
